@@ -27,12 +27,13 @@
 
 如图：
 创建了3个环境：
-
+![3个环境](https://github.com/zouzhirong/configx/blob/master/docs/images/env.png)
 
 创建了3个Profile：
+![3个profile](https://github.com/zouzhirong/configx/blob/master/docs/images/profile.png)
 
 在prod环境下，创建了3个activity.xml，分别属于default、ios、android 3个不同的Profile。
-
+![活动](https://github.com/zouzhirong/configx/blob/master/docs/images/activity.png)
 
 client来配置时，需要同时指定这三个维度：
 * 应用，指定获取哪个应用下的配置
@@ -50,6 +51,10 @@ client来配置时，需要同时指定这三个维度：
 
 profiles不仅可以支持2个，可以指定若干个。
 比如现在这个游戏要求新开的10服的活动配置[activity.xml]与其他9个服不同，这样的话，我们可以分别为ios平台和android平台增加2个新的profile分别为：ios-server-10、android-server-10，然后在ios-server-10、android-server-10下分别定义activity.xml，然后客户端获取配置时指定profiles。
+![profiles](https://github.com/zouzhirong/configx/blob/master/docs/images/profile-activity.png)
+![activity2](https://github.com/zouzhirong/configx/blob/master/docs/images/activity2.png)
+
+
 ios平台的每个服的profiles指定为：ios-server-服ID,ios，这样10服由于定义了activity.xml，就能优先获取到ios-server-10下的activity.xml。
 android平台的每个服profiles指定为：android-server-服ID,ios，这样10服由于定义了activity.xml，就能优先获取到ios-server-10下的activity.xml。
 
