@@ -11,9 +11,9 @@
 1. 添加Maven依赖
 ```
 <dependency>
-    <groupId>com.configx</groupId>
-    <artifactId>configx-client</artifactId>
-    <version>1.0.0</version>
+  <groupId>com.configx</groupId>
+  <artifactId>configx-client</artifactId>
+  <version>1.0.1</version>
 </dependency>
 ```
 
